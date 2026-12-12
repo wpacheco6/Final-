@@ -1,0 +1,197 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Georgia, serif;
+    background: linear-gradient(135deg, #10091f, #211037, #120b20);
+    color: #f5eaff;
+    text-align: center;
+    min-height: 100vh;
+    padding: 40px 20px;
+}
+
+/* ==========================================
+   MAIN HEADING I THINK ?
+========================================== */
+
+h1 {
+    font-size: 3rem;
+    color: #d6a6ff;
+    text-shadow: 0 0 15px #a855f7;
+    margin-bottom: 20px;
+    letter-spacing: 3px;
+}
+
+h2 {
+    color: #e8caff;
+    margin-bottom: 15px;
+}
+
+/* ==========================================
+   TOTAL OFFERINGS PROBABLY 
+========================================== */
+
+#total {
+    color: #ffcf70;
+    font-size: 2rem;
+    font-weight: bold;
+    text-shadow: 0 0 10px #ffae42;
+}
+
+/* ==========================================
+   PET CARDS
+========================================== */
+
+#pets {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin: 40px auto;
+    max-width: 1000px;
+}
+
+.pet-card {
+    background: rgba(75, 39, 105, 0.5);
+    border: 2px solid #a855f7;
+    border-radius: 18px;
+    padding: 30px 20px;
+    width: 260px;
+    box-shadow: 0 0 20px rgba(168, 85, 247, 0.25);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.pet-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 0 30px rgba(192, 132, 252, 0.6);
+}
+
+.pet-card h2 {
+    font-size: 1.8rem;
+    margin-bottom: 15px;
+}
+
+.pet-card p {
+    color: #e9d5ff;
+    font-size: 1.1rem;
+    margin-top: 12px;
+}
+
+/* ==========================================
+   BUTTONS
+========================================== */
+
+button {
+    background: linear-gradient(135deg, #9333ea, #6b21a8);
+    color: white;
+    border: 2px solid #d8b4fe;
+    border-radius: 30px;
+    padding: 15px 30px;
+    font-size: 1.1rem;
+    font-family: Georgia, serif;
+    cursor: pointer;
+    margin: 15px 10px;
+    box-shadow: 0 0 15px rgba(168, 85, 247, 0.4);
+    transition: all 0.3s ease;
+}
+
+button:hover {
+    background: linear-gradient(135deg, #c084fc, #9333ea);
+    transform: scale(1.08);
+    box-shadow: 0 0 25px #c084fc;
+}
+
+button:active {
+    transform: scale(0.95);
+}
+
+/* ==========================================
+   MESSAGE DISPLAY
+========================================== */
+
+#message {
+    color: #ffcf70;
+    font-size: 1.3rem;
+    font-weight: bold;
+    margin: 25px auto;
+    max-width: 700px;
+    text-shadow: 0 0 10px rgba(255, 207, 112, 0.5);
+}
+
+/* ==========================================
+   PROPHECY
+========================================== */
+
+#note {
+    background: rgba(168, 85, 247, 0.15);
+    border: 1px solid #c084fc;
+    border-radius: 15px;
+    color: #e9d5ff;
+    padding: 25px;
+    margin: 20px auto;
+    max-width: 500px;
+    font-size: 1.2rem;
+    box-shadow: 0 0 20px rgba(168, 85, 247, 0.2);
+}
+
+/* ==========================================
+   FLOATING TREAT ANIMATION
+========================================== */
+
+.floating {
+    position: fixed;
+    font-size: 2rem;
+    pointer-events: none;
+    z-index: 1000;
+    animation: floatUp 1.5s ease-out forwards;
+}
+
+@keyframes floatUp {
+    0% {
+        opacity: 1;
+        transform: translateY(0) rotate(0deg);
+    }
+
+    100% {
+        opacity: 0;
+        transform: translateY(-180px) rotate(360deg);
+    }
+}
+
+/* ==========================================
+   MOBILE RESPONSIVENESS
+========================================== */
+
+@media (max-width: 600px) {
+
+    body {
+        padding: 25px 12px;
+    }
+
+    h1 {
+        font-size: 2rem;
+    }
+
+    #pets {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .pet-card {
+        width: 90%;
+        max-width: 320px;
+    }
+
+    button {
+        font-size: 1rem;
+        padding: 12px 22px;
+    }
+
+    #message {
+        font-size: 1.1rem;
+    }
+}
